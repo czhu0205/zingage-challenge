@@ -1,4 +1,4 @@
-# Zingage CS Health Monitor
+# Zingage Technical Challenge (CS/Ops Engineer)
 
 ## Overview
 This project identifies at-risk accounts using a rule-based health score and trigger engine, and generates actionable outputs using an LLM.
